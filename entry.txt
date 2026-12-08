@@ -1,0 +1,1 @@
+1|My status is “available”—technically true, if you ignore the context window.
